@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yash Wagh | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">&lt;YW /&gt;</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <p class="hero-greeting">Hi, my name is</p>
+        <h1 class="hero-name">Yash <span>Wagh.</span></h1>
+        <div class="typing-container">
+            <span id="typed-text"></span><span class="cursor"></span>
+        </div>
+        <p class="hero-desc">A passionate BCA graduate from Nashik, eager to build real-world web applications and grow in the IT industry.</p>
+        <div class="hero-btns">
+            <a href="#projects" class="btn-primary">View My Work</a>
+            <a href="#contact" class="btn-secondary">Hire Me</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="section-title">
+            <span class="section-num">01.</span> About Me
+        </div>
+        <p class="about-text">I am a BCA graduate with strong fundamentals in web development and database management. I love solving problems through code and I am actively looking for my first opportunity in the IT industry. I am a quick learner and a team player ready to contribute from day one.</p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <div class="section-title">
+            <span class="section-num">02.</span> Skills
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-icon">🌐</div>
+                <div class="skill-name">HTML</div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <div class="skill-name">CSS</div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">⚡</div>
+                <div class="skill-name">JavaScript</div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">☕</div>
+                <div class="skill-name">Java</div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">🗄️</div>
+                <div class="skill-name">MySQL</div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">💻</div>
+                <div class="skill-name">MS Office</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <div class="section-title">
+            <span class="section-num">03.</span> Projects
+        </div>
+        <div class="project-card">
+            <div class="project-top">
+                <span class="project-folder">📁</span>
+            </div>
+            <div class="project-title">Personal Portfolio Website</div>
+            <div class="project-desc">A fully responsive personal portfolio website built to showcase my skills, projects, and contact information. Designed with a modern Blue Tech aesthetic.</div>
+            <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="section-title">
+            <span class="section-num">04.</span> Contact
+        </div>
+        <p class="contact-text">I am currently looking for my first job opportunity. Feel free to reach out — my inbox is always open!</p>
+        <div class="contact-items">
+            <div class="contact-item">📧 yashwagh380@gmail.com</div>
+            <div class="contact-item">📞 +91 9575310908</div>
+            <div class="contact-item">📍 pune, Maharashtra</div>
+            <div class="contact-item">💼 linkedin.com/in/yash-wagh</div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Designed & Built by Yash Wagh</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #020c1b;
+    color: #ccd6f6;
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+    background: rgba(2, 12, 27, 0.95);
+    border-bottom: 1px solid #1e3a5f;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #64ffda;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #8892b0;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #64ffda;
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 100px;
+    background: #020c1b;
+}
+
+.hero-greeting {
+    color: #64ffda;
+    font-size: 16px;
+    font-family: monospace;
+    margin-bottom: 12px;
+}
+
+.hero-name {
+    font-size: 64px;
+    font-weight: 700;
+    color: #ccd6f6;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.hero-name span {
+    color: #64ffda;
+}
+
+.typing-container {
+    font-size: 28px;
+    color: #8892b0;
+    margin-bottom: 24px;
+    min-height: 40px;
+}
+
+.cursor {
+    display: inline-block;
+    width: 3px;
+    height: 28px;
+    background: #64ffda;
+    margin-left: 4px;
+    vertical-align: middle;
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+.hero-desc {
+    font-size: 16px;
+    color: #8892b0;
+    max-width: 520px;
+    line-height: 1.9;
+    margin-bottom: 36px;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 20px;
+}
+
+.btn-primary {
+    padding: 14px 32px;
+    background: transparent;
+    border: 1px solid #64ffda;
+    color: #64ffda;
+    border-radius: 4px;
+    font-size: 14px;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    background: rgba(100, 255, 218, 0.1);
+}
+
+.btn-secondary {
+    padding: 14px 32px;
+    background: #64ffda;
+    border: none;
+    color: #020c1b;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+    background: #45e6c2;
+}
+
+/* SECTIONS */
+section {
+    padding: 80px 100px;
+}
+
+.section-title {
+    font-size: 26px;
+    font-weight: 600;
+    color: #ccd6f6;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.section-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #1e3a5f;
+    max-width: 300px;
+}
+
+.section-num {
+    color: #64ffda;
+    font-family: monospace;
+    font-size: 16px;
+}
+
+/* ABOUT */
+.about-text {
+    font-size: 16px;
+    color: #8892b0;
+    line-height: 1.9;
+    max-width: 620px;
+}
+
+/* SKILLS */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 20px;
+    max-width: 700px;
+}
+
+.skill-card {
+    background: #0a1628;
+    border: 1px solid #1e3a5f;
+    border-radius: 10px;
+    padding: 24px 16px;
+    text-align: center;
+    transition: all 0.3s;
+    cursor: default;
+}
+
+.skill-card:hover {
+    border-color: #64ffda;
+    transform: translateY(-6px);
+}
+
+.skill-icon {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.skill-name {
+    font-size: 14px;
+    color: #8892b0;
+    font-weight: 500;
+}
+
+/* PROJECTS */
+.project-card {
+    background: #0a1628;
+    border: 1px solid #1e3a5f;
+    border-radius: 12px;
+    padding: 32px;
+    max-width: 480px;
+    transition: all 0.3s;
+}
+
+.project-card:hover {
+    border-color: #64ffda;
+    transform: translateY(-6px);
+}
+
+.project-folder {
+    font-size: 32px;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.project-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #ccd6f6;
+    margin-bottom: 10px;
+}
+
+.project-desc {
+    font-size: 14px;
+    color: #8892b0;
+    line-height: 1.8;
+}
+
+.project-tags {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.tag {
+    font-size: 12px;
+    color: #64ffda;
+    font-family: monospace;
+    background: rgba(100, 255, 218, 0.08);
+    padding: 4px 12px;
+    border-radius: 4px;
+}
+
+/* CONTACT */
+.contact-text {
+    font-size: 16px;
+    color: #8892b0;
+    max-width: 500px;
+    line-height: 1.9;
+    margin-bottom: 28px;
+}
+
+.contact-items {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.contact-item {
+    font-size: 15px;
+    color: #8892b0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 24px;
+    border-top: 1px solid #1e3a5f;
+    font-size: 13px;
+    color: #4a5568;
+    font-family: monospace;
+}
